@@ -898,8 +898,8 @@
     );
   }
 
-  function renderMoreSetup() {
-    const setup = CFG.more.setup;
+  function renderMoreStack() {
+    const stack = CFG.more.stack;
     return (
       '<div class="more-subview">' +
       '<button type="button" class="back-btn" data-more-back>' +
@@ -908,12 +908,12 @@
       esc(CFG.more.title) +
       "</span></button>" +
       '<header class="page-head subview-head"><h2>' +
-      esc(setup.title) +
+      esc(stack.title) +
       "</h2><p>" +
-      esc(setup.subtitle) +
+      esc(stack.subtitle) +
       "</p></header>" +
       '<div class="setup-sections">' +
-      setup.sections.map(renderSetupSection).join("") +
+      stack.sections.map(renderSetupSection).join("") +
       "</div></div>"
     );
   }
@@ -994,7 +994,7 @@
   function renderMorePanel() {
     const view = state.moreView;
     let content = renderMoreMain();
-    if (view === "setup") content = renderMoreSetup();
+    if (view === "stack") content = renderMoreStack();
     if (view === "contact") content = renderMoreContact();
     const hidden = state.tab === "more" ? "" : " hidden";
     return (
@@ -1337,7 +1337,7 @@
         const action = tile.getAttribute("data-more-action");
         if (action === "modal" || id === "commissions") {
           openModal("commissions");
-        } else if (id === "setup" || id === "contact") {
+        } else if (id === "stack" || id === "contact") {
           state.moreView = id;
           refreshMore();
         }
@@ -1496,7 +1496,7 @@
     if (CFG.site && CFG.site.background) {
       document.documentElement.style.setProperty("--site-bg", CFG.site.background);
     }
-    document.title = (CFG.site && CFG.site.title) || "itsfizys";
+    document.title = (CFG.site && CFG.site.title) || "shinoholic";
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription && CFG.site && CFG.site.description) {
       metaDescription.setAttribute("content", CFG.site.description);
