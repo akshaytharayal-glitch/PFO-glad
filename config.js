@@ -10,7 +10,7 @@
  */
 window.SITE_CONFIG = {
   site: {
-    title: "itsfizys",
+    title: "shinoholic",
     description:
       "Full-stack dev building products for the web. Design, engineering, and everything in between.",
     frameColor: "#111113",
@@ -19,11 +19,11 @@ window.SITE_CONFIG = {
 
   profile: {
     name: "adam",
-    handle: "@itsfizys",
+    handle: "@shinoholic",
     avatar: "assets/avatar.png",
     status: "dnd", // fallback until Lanyard loads; dnd | online | idle | offline
-    discordUserId: "1124248109472550993",
-    bio: "i make discord bots, websites and desktop software like hedwig.site and aeroxdevs.in. some of them got kinda big. currently studying for my bsc in computer science, specialising in cyber security and networks.",
+    discordUserId: "251128991589728266",
+    bio: "i make discord bots, websites and desktop software like hedwig.site and aeroxdevs.in. some of them got kinda big.",
     commissionsLabel: "commissions"
   },
 
@@ -134,7 +134,7 @@ window.SITE_CONFIG = {
     title: "more",
     subtitle: "everything else that didn't fit anywhere",
     tiles: [
-      { id: "setup", title: "setup", subtitle: "gear & apps", icon: "devices" },
+      { id: "stack", title: "stack", subtitle: "languages & tools", icon: "layers" },
       { id: "contact", title: "contact", subtitle: "say hi", icon: "chat" },
       {
         id: "commissions",
@@ -146,162 +146,30 @@ window.SITE_CONFIG = {
       }
     ],
 
-    setup: {
-      title: "setup",
-      subtitle: "the gear and software i use every day",
+    stack: {
+      title: "stack",
+      subtitle: "languages, tools and databases i build with",
       sections: [
         {
-          title: "pc",
-          layout: "cards",
-          items: [
-            {
-              label: "gpu",
-              name: "RTX 3080",
-              sub: "NVIDIA GeForce",
-              icon: "gpu",
-              size: "half",
-              large: true
-            },
-            {
-              label: "cpu",
-              name: "Ryzen 5 7600X",
-              sub: "AMD · 6 cores",
-              icon: "cpu",
-              size: "half",
-              large: true
-            },
-            {
-              label: "memory",
-              name: "32GB DDR5",
-              sub: "AORUS · 6000mt/s",
-              icon: "memory",
-              size: "third"
-            },
-            {
-              label: "motherboard",
-              name: "B650 AORUS ELITE AX",
-              sub: "Gigabyte",
-              icon: "circuit",
-              size: "third"
-            },
-            {
-              label: "storage",
-              name: "2.7TB",
-              icon: "storage",
-              size: "third",
-              lines: ["Lexar NM620 256GB", "Samsung 850 EVO 500GB", "Seagate BarraCuda 2TB"]
-            }
-          ]
-        },
-        {
-          title: "desk",
-          layout: "cards",
-          items: [
-            {
-              label: "main monitor",
-              name: "TUF VG249QM5A",
-              sub: "ASUS · 24\"",
-              icon: "monitor",
-              size: "half",
-              large: true
-            },
-            {
-              label: "second monitor",
-              name: "MP223 E2",
-              sub: "MSI",
-              icon: "monitor",
-              size: "half",
-              large: true
-            },
-            { label: "keyboard", name: "AULA F75", icon: "keyboard", size: "third" },
-            { label: "mouse", name: "Attack Shark R2", icon: "mouse", size: "third" },
-            { label: "tablet", name: "XP-Pen", icon: "tablet", size: "third" },
-            {
-              label: "chair",
-              name: "TITAN Evo",
-              sub: "Secretlab",
-              icon: "chair",
-              size: "third"
-            }
-          ]
-        },
-        {
-          title: "audio",
-          layout: "cards",
-          items: [
-            {
-              label: "headset",
-              name: "Arctis Nova 5X",
-              sub: "SteelSeries",
-              icon: "headset",
-              size: "half",
-              large: true
-            },
-            {
-              label: "mic",
-              name: "AM8",
-              sub: "FIFINE",
-              icon: "mic",
-              size: "half",
-              large: true
-            },
-            {
-              label: "earbuds",
-              name: "CMF Buds",
-              sub: "Nothing",
-              icon: "earbuds",
-              size: "full"
-            }
-          ]
-        },
-        {
-          title: "daily drivers",
+          title: "languages",
           layout: "daily",
           items: [
-            { name: "VS Code", label: "editor", icon: "code" },
-            { name: "Terminal", label: "terminal", icon: "terminal" },
-            { name: "Brave", label: "browser", brand: "brave" },
-            { name: "Spotify", label: "music", brand: "spotify" }
+            { name: "JavaScript", label: "language", brand: "javascript" },
+            { name: "TypeScript", label: "language", brand: "typescript" },
+            { name: "Python", label: "language", brand: "python" }
           ]
         },
         {
-          title: "editor",
-          layout: "split",
+          title: "tools & data",
+          layout: "daily",
           items: [
-            {
-              label: "theme",
-              name: "Dark Horizon",
-              sub: "by mcagampan",
-              icon: "palette"
-            },
-            {
-              label: "font",
-              name: "Consolas",
-              sub: "vs code default",
-              icon: "font",
-              mono: true
-            }
-          ]
-        },
-        {
-          title: "also using",
-          layout: "pills",
-          items: [
-            "Warp",
-            "Docker",
-            "Beekeeper Studio",
-            "Postman",
-            "Insomnia",
-            "Figma",
-            "Discord",
-            "OBS",
-            "Medal",
-            "ShareX",
-            "PowerToys",
-            "Tailscale",
-            "Wallpaper Engine",
-            "SteelSeries GG",
-            "Windows 11 Pro"
+            { name: "discord.js", label: "library", brand: "discord" },
+            { name: "Node.js", label: "runtime", brand: "nodedotjs" },
+            { name: "MongoDB", label: "database", brand: "mongodb" },
+            { name: "PostgreSQL", label: "database", brand: "postgresql" },
+            { name: "Docker", label: "containers", brand: "docker" },
+            { name: "Git", label: "version control", brand: "git" },
+            { name: "Linux", label: "operating system", brand: "linux" }
           ]
         }
       ]
@@ -316,8 +184,8 @@ window.SITE_CONFIG = {
       socials: [
         {
           label: "github",
-          handle: "@itsfizys",
-          url: "https://github.com/itsfizys",
+          handle: "@shinoholic",
+          url: "https://github.com/shinoholic",
           brand: "github",
           copy: false
         },
@@ -330,7 +198,7 @@ window.SITE_CONFIG = {
         },
         {
           label: "discord",
-          handle: "@itsfizys",
+          handle: "@shinoholic",
           url: "",
           brand: "discord",
           copy: true
@@ -425,7 +293,7 @@ window.SITE_CONFIG = {
         }
       ],
       footerEmail: "aeroxdevs@gmail.com",
-      footerDiscord: "@itsfizys",
+      footerDiscord: "@shinoholic",
       footerNote: "usually replies within a day"
     }
   }

@@ -1,4 +1,4 @@
-# itsfizys
+# shinoholic
 
 A static personal site with five tabs: home, music, projects, journal, and more.
 
@@ -22,7 +22,7 @@ Live data comes from two sources:
 - Music tab with one Spotify embed that contains exactly five songs.
 - Projects tab with a carousel for Hedwig and AeroXDevs.
 - Journal tab with article pages that open in the browser.
-- More tab with setup, contact, and commissions.
+- More tab with stack, contact, and commissions.
 - Central config file for all text, links, images, and content.
 
 ----------------------------------------------------------------
@@ -75,7 +75,7 @@ After editing, reload the page.
 The home page fetches live Discord data from:
 
 ```
-https://api.lanyard.rest/v1/users/1124248109472550993
+https://api.lanyard.rest/v1/users/251128991589728266
 ```
 
 The user id is set in `app.js`. The page updates the username, avatar, name, and status. If there is no current activity, the home card shows "no activity".
@@ -166,14 +166,14 @@ Then open `http://localhost:3000`.
 
 ## Credits
 
-Made by itsfizys.
+Made by shinoholic.
 
 Inspired by adoomi.dev.
 
-- GitHub: https://github.com/itsfizys
+- GitHub: https://github.com/shinoholic
 - YouTube: https://youtube.com/@aeroxdevs
 - Email: aeroxdevs@gmail.com
-- Discord: @itsfizys
+- Discord: @shinoholic
 
 ----------------------------------------------------------------
 
