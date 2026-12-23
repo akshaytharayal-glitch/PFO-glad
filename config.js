@@ -5,8 +5,8 @@ window.CFG = {
   handle: "gladi_mon",
   bio: "i make discord bots and websites, like Timepass v2 and GLADI View.",
   services: ["Discord bots", "Web development", "Dashboards", "UI design"],
-  codeCubes: ["JS", "TS", "PY", "HTML", "CSS", "djs", "Node", "React", "</>", "{ }", "!cmd", "DB", "Git", "npm"],
-  realTools: [["Claude", "#d9774f"], ["ChatGPT", "#10a37f"], ["Replit", "#f26207"], ["VS Code", "#2489ca"], ["GitHub", "#6e5494"], ["Vercel", "#444"]],
+  codeCubes: ["javascript", "typescript", "python", "html5", "css3", "discordjs", "nodejs", "react", "git", "npm"],
+  realTools: [["Claude", "#fff"], ["ChatGPT", "#fff"], ["Replit", "#fff"], ["GitHub", "#fff"], ["Vercel", "#fff"]],
   projects: [
     { title: "Timepass v2", url: "https://timepass.freesrv.com", image: "assets/timepass.webp",
       text: "My Discord bot: tickets, giveaways, protection, logs, welcome and more.", tags: ["344 commands", "discord bot"] },

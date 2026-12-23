@@ -7,10 +7,11 @@
 <meta name="description" content="GLADI: Discord bots and websites.">
 <link rel="icon" href="assets/avatar.png">
 <link rel="stylesheet" href="styles.css">
-<style>html{background:#050505}.liquid,#cloth{filter:grayscale(1)}.vibe{margin-top:18px;font-size:14px;color:#d8d8d8}</style>
+<style>html{background:#050505}.liquid{filter:grayscale(1)}.vibe{margin-top:18px;font-size:14px;color:#d8d8d8}.social{display:flex;gap:12px}.social a{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;border:1px solid #ffffff33;background:#ffffff14}.social img{width:24px;height:24px;filter:invert(1)}#home.on{gap:100px}.discord{background:#ffffff14}.prog i{background:#eee}#blob{background:#ffffff24}@media(min-width:860px){#home.on{gap:56px}.glass{margin-top:44px}}</style>
 <script src="config.js" defer></script>
 <script src="fx.js" defer></script>
 <script src="gate.js" defer></script>
+<script src="extras.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -28,7 +29,10 @@
         <div><h1 id="name"></h1><p id="handle"></p></div>
       </div>
       <p id="bio"></p>
-      <button class="btn" data-go="contact">contact me &rarr;</button>
+      <div class="social">
+        <a href="https://discord.com/users/1326204070104666213" target="_blank" rel="noopener" aria-label="Discord"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/discord.svg" alt="Discord"></a>
+        <a href="https://youtube.com/@gladi_sir122" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/youtube.svg" alt="YouTube"></a>
+      </div>
       <div class="card" id="activity" aria-live="polite"></div>
       <time id="clock"></time>
     </div>
