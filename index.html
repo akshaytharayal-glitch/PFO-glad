@@ -7,15 +7,15 @@
 <meta name="description" content="GLADI: Discord bots and websites.">
 <link rel="icon" href="assets/avatar.png">
 <link rel="stylesheet" href="styles.css">
+<style>html{background:#050505}.liquid,#cloth{filter:grayscale(1)}.vibe{margin-top:18px;font-size:14px;color:#d8d8d8}</style>
 <script src="config.js" defer></script>
 <script src="fx.js" defer></script>
+<script src="gate.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
 <div class="liquid" aria-hidden="true"><i></i><i></i><i></i></div>
-
 <nav id="bar" aria-label="Pages"><span id="blob"></span></nav>
-
 <main>
   <section class="page on" id="home">
     <div class="intro">
@@ -32,11 +32,10 @@
       <div class="card" id="activity" aria-live="polite"></div>
       <time id="clock"></time>
     </div>
-
     <div class="glass" id="glass">
       <div id="grab" aria-hidden="true"></div>
       <div class="silk" id="silk">
-        <div class="under"><h3>real tools</h3><div id="real"></div></div>
+        <div class="under"><h3>real tools</h3><div id="real"></div><p class="vibe">I&rsquo;m just a vibe coder 😅</p></div>
         <canvas id="cloth" aria-label="Tools I use. Drag the cloth to see what is under it."></canvas>
       </div>
       <div class="side">
@@ -45,13 +44,11 @@
       </div>
     </div>
   </section>
-
   <section class="page" id="projects"><h2>projects</h2><div id="list" class="grid"></div></section>
   <section class="page" id="contact"><h2>contact</h2><div id="links" class="grid"></div></section>
 </main>
-
 <canvas id="snow" aria-hidden="true"></canvas>
-<canvas id="gate" tabindex="0" role="button" aria-label="Page not found. I think this dev is stupid. Tap anywhere."></canvas>
+<canvas id="gate" tabindex="0" role="button" aria-label="Aw, Snap! I think this dev is stupid. Reload."></canvas>
 <noscript><style>#gate{display:none}</style><p>This site needs JavaScript.</p></noscript>
 </body>
 </html>

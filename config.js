@@ -4,7 +4,7 @@ window.CFG = {
   name: "GLADI",
   handle: "gladi_mon",
   bio: "i make discord bots and websites, like Timepass v2 and GLADI View.",
-  services: ["Discord bots", "Web development", "APIs", "Dashboards", "UI design"],
+  services: ["Discord bots", "Web development", "Dashboards", "UI design"],
   codeCubes: ["JS", "TS", "PY", "HTML", "CSS", "djs", "Node", "React", "</>", "{ }", "!cmd", "DB", "Git", "npm"],
   realTools: [["Claude", "#d9774f"], ["ChatGPT", "#10a37f"], ["Replit", "#f26207"], ["VS Code", "#2489ca"], ["GitHub", "#6e5494"], ["Vercel", "#444"]],
   projects: [
@@ -15,7 +15,6 @@ window.CFG = {
   ],
   links: [
     { label: "Discord", text: "@gladi_mon (tap to copy)", copy: "gladi_mon" },
-    { label: "YouTube", text: "@gladi_sir122", url: "https://youtube.com/@gladi_sir122" },
-    { label: "GitHub", text: "akshaytharayal-glitch", url: "https://github.com/akshaytharayal-glitch" }
+    { label: "YouTube", text: "@gladi_sir122", url: "https://youtube.com/@gladi_sir122" }
   ]
 };
